@@ -1,4 +1,21 @@
-Hi, I'm Zach
+# Zach Hatch
+
+I build data tools and AI-agent workflows where a person approves what matters, and I write down how each change was checked. Most of my code is written with Claude Code and Codex; I decide what ships. TypeScript and Python, some Rust.
+
+Open to remote roles and freelance work: [LinkedIn](https://www.linkedin.com/in/zachary-hatch-b742751aa/)
+
+## Open source (12 merged PRs)
+
+- **[T3 Code](https://github.com/pingdotgg/t3code/pulls?q=is%3Apr+is%3Amerged+author%3AZacharon)** (4): Windows fixes for link parsing, Azure clone URLs, reserved test ports and the `check:changed` script.
+- **[Open States](https://github.com/openstates/openstates-scrapers/pulls?q=is%3Apr+is%3Amerged+author%3AZacharon)** (4): an Ohio resolution that passed 95–0 was recorded as failed; also West Virginia absences and Colorado committee vote counts.
+- **[NetBox MCP Server](https://github.com/netboxlabs/netbox-mcp-server/pulls?q=is%3Apr+is%3Amerged+author%3AZacharon)** (2) and **[xerj](https://github.com/xerj-org/xerj/pulls?q=is%3Apr+is%3Amerged+author%3AZacharon)** (2, including the CLA): docs fixes and a Windows MCP field report.
+
+## Projects
+
+- **[Live Map](https://github.com/Zacharon/live-map)**: earthquakes, hazards and weather alerts from USGS, NASA EONET, NOAA and GDACS on one map, each linked to its source. Live at [liveworldmap.netlify.app](https://liveworldmap.netlify.app/).
+- **[OSINT Forge](https://github.com/Zacharon/osint-forge)**: the Python pipeline behind it. It scrubs PII, requires human review, and stays in dry-run until a source is approved.
+- **[AEOS](https://github.com/Zacharon/AEOS)**: how I work with coding agents. Project facts live in files, each session gets a bounded handoff, and nothing becomes trusted knowledge until I approve it.
+- **[Civic Ledger](https://github.com/Zacharon/civic-ledger)**: an early, unreleased table of U.S. officeholders' money, votes and promises, every number linked to its primary source.
 
 <!-- public-floorplan:start -->
 ## Explore the architecture
@@ -7,15 +24,3 @@ Hi, I'm Zach
 
 A map of this repository’s public source at `d2c7b02a`. Selected-entry overview; shows representative public files and package boundaries, not an exhaustive dependency or route inventory.
 <!-- public-floorplan:end -->
-
-I build tools that pull public information together and show where every piece came from. Much of the code is written with AI agents, and I decide what ships. Mostly TypeScript and Python, plus some C# and Unity for games. Open to freelance work.
-
-## Work you can open
-
-- [Live Map](https://github.com/Zacharon/live-map) puts earthquakes, storms, disasters, and weather alerts from USGS, NASA EONET, NOAA, and GDACS on one map. Each event links to the original report. The site is [liveworldmap.netlify.app](https://liveworldmap.netlify.app/).
-- [OSINT Forge](https://github.com/Zacharon/osint-forge) is the Python backend for that map. It scrubs PII, requires human review, and stays in dry-run until a live source is approved.
-- [Civic Ledger](https://github.com/Zacharon/civic-ledger) is an early table of U.S. officeholders: campaign money, votes, and promises, with every number meant to link to its primary source. It is not deployed.
-- [AEOS](https://github.com/Zacharon/AEOS) is how I work with coding agents. Project facts live in files, each session gets a bounded handoff, and nothing becomes trusted knowledge until I approve it.
-- Merged scraper fixes in [Open States](https://github.com/openstates/openstates-scrapers/pulls?q=is%3Amerged+author%3AZacharon): Ohio bill actions, West Virginia Senate roll calls, and Colorado committee votes.
-
-I also run a small home lab: a private network with a written access split, hardened DNS and monitoring, phone alerts, and encrypted backups with a checked restore.
