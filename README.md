@@ -1,6 +1,6 @@
 # Zach
 
-I build data tools and AI-agent workflows where a person approves what matters, and I write down how each change was checked. Most of my code is written with Claude Code and Codex. Independent reviewer agents, usually from a different vendor, check each change, and I read their reviews before deciding what ships. TypeScript and Python, some Rust.
+I build data tools and AI workflows in Python and TypeScript. My projects cover source citations, approval before a write, and recovery after a restart.
 
 Open to remote roles and freelance work: [LinkedIn](https://www.linkedin.com/in/zachary-hatch-b742751aa/)
 
