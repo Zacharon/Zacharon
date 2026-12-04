@@ -4,6 +4,8 @@ I build data tools and AI workflows in Python and TypeScript. My projects cover 
 
 Open to remote roles and freelance work: [LinkedIn](https://www.linkedin.com/in/zachary-hatch-b742751aa/)
 
+[Try Live Map](https://liveworldmap.netlify.app/) to explore natural hazards and weather alerts worldwide and trace each event to its source.
+
 ## Open source (12 merged PRs)
 
 - **[T3 Code](https://github.com/pingdotgg/t3code/pulls?q=is%3Apr+is%3Amerged+author%3AZacharon)** (4): Windows fixes for link parsing, Azure clone URLs, reserved test ports and the `check:changed` script.
@@ -17,7 +19,7 @@ Every repo below says which parts were tested, which ran live and which never di
 **AI engineering**
 - **[hitl-agent](https://github.com/Zacharon/hitl-agent)**: an agent whose side effects wait for a person's approval, enforced in the dispatch code rather than the prompt. [Demo page](https://zacharon.github.io/hitl-agent/).
 - **[evals-from-logs](https://github.com/Zacharon/evals-from-logs)**: turns prompt logs into draft eval suites, run on a public human-conversation dataset. [Demo page](https://zacharon.github.io/evals-from-logs/).
-- **[sql-guardrail](https://github.com/Zacharon/sql-guardrail)**: text-to-SQL that cannot destroy data. Two independent layers stop writes, each tested with the other turned off.
+- **[sql-guardrail](https://github.com/Zacharon/sql-guardrail)**: a read-only SQLite text-to-SQL demo with two independent checks for writes. [See the test results](https://github.com/Zacharon/sql-guardrail#results).
 - **[ask-your-docs](https://github.com/Zacharon/ask-your-docs)**: search over Markdown with citations, and an eval that reports where it refuses or falls short.
 
 **Security (one connected set)**
@@ -34,11 +36,3 @@ Every repo below says which parts were tested, which ran live and which never di
 - **[OSINT Forge](https://github.com/Zacharon/osint-forge)**: the Python pipeline behind it. It scrubs PII, requires human review, and stays in dry-run until a source is approved.
 - **[Civic Ledger](https://github.com/Zacharon/civic-ledger)**: an early, unreleased table of U.S. officeholders' money, votes and promises, every number linked to its primary source.
 - **[AEOS](https://github.com/Zacharon/AEOS)**: how I work with coding agents. Project facts live in files, each session gets a bounded handoff, and nothing becomes trusted knowledge until I approve it.
-
-<!-- public-floorplan:start -->
-## Explore the architecture
-
-[**Open the interactive Floorplan**](https://zacharon.github.io/Zacharon/floorplans/Zacharon.html) · [Standalone HTML file](https://github.com/Zacharon/Zacharon/blob/main/docs/floorplan.html)
-
-A map of this repository’s public source at `d2c7b02a`. Selected-entry overview; shows representative public files and package boundaries, not an exhaustive dependency or route inventory.
-<!-- public-floorplan:end -->
