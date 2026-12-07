@@ -1,6 +1,6 @@
 # Zach
 
-I build agent workflows and data tools in Python and TypeScript. I write most of my code by directing coding agents like Claude Code, then check their work with tests, CI and review. My projects cover source citations, approval before a write, and recovery after a restart.
+I build agent workflows and data tools in Python and TypeScript. I write most of my code by directing coding agents in [T3 Code](https://github.com/pingdotgg/t3code) and Claude Code, and I run them across providers so one model checks another: GPT reviews Claude's changes and Claude reviews GPT's. Tests, CI and my own review come after that. My projects cover source citations, approval before a write, and recovery after a restart.
 
 Open to remote junior AI engineer roles, AI agency work and freelance projects: [LinkedIn](https://www.linkedin.com/in/zachary-hatch-b742751aa/)
 
