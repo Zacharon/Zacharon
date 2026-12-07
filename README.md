@@ -1,20 +1,23 @@
 # Zach
 
-I build data tools and AI workflows in Python and TypeScript. My projects cover source citations, approval before a write, and recovery after a restart.
+I build agent workflows and data tools in Python and TypeScript. I write most of my code by directing coding agents like Claude Code, then check their work with tests, CI and review. My projects cover source citations, approval before a write, and recovery after a restart.
 
-Open to remote roles and freelance work: [LinkedIn](https://www.linkedin.com/in/zachary-hatch-b742751aa/)
+Open to remote junior AI engineer roles, AI agency work and freelance projects: [LinkedIn](https://www.linkedin.com/in/zachary-hatch-b742751aa/)
 
 [Try Live Map](https://liveworldmap.netlify.app/) to explore natural hazards and weather alerts worldwide and trace each event to its source.
 
-## Open source (12 merged PRs)
+## Open source (13 merged PRs in 5 projects)
 
+- **[Scrapling](https://github.com/D4Vinci/Scrapling/pulls?q=is%3Apr+is%3Amerged+author%3AZacharon)** (1): `.parent` on text after an inline element returned the wrong element. The fix shipped in [v0.5.3](https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.3), which credits it.
 - **[T3 Code](https://github.com/pingdotgg/t3code/pulls?q=is%3Apr+is%3Amerged+author%3AZacharon)** (4): Windows fixes for link parsing, Azure clone URLs, reserved test ports and the `check:changed` script.
 - **[Open States](https://github.com/openstates/openstates-scrapers/pulls?q=is%3Apr+is%3Amerged+author%3AZacharon)** (4): an Ohio resolution that passed 95–0 was recorded as failed; also West Virginia absences and Colorado committee vote counts.
 - **[NetBox MCP Server](https://github.com/netboxlabs/netbox-mcp-server/pulls?q=is%3Apr+is%3Amerged+author%3AZacharon)** (2) and **[xerj](https://github.com/xerj-org/xerj/pulls?q=is%3Apr+is%3Amerged+author%3AZacharon)** (2, including the CLA): docs fixes and a Windows MCP field report.
 
+In review: [Open States #6075](https://github.com/openstates/openstates-scrapers/pull/6075) (Colorado amendment votes), [Rokit #121 and #122](https://github.com/rojo-rbx/rokit/pulls?q=is%3Apr+author%3AZacharon) (system-info output and `rokit add` guidance) and [Obsidian Importer #699](https://github.com/obsidianmd/obsidian-importer/pull/699) (Logseq imports).
+
 ## Projects
 
-Every repo below says which parts were tested, which ran live and which never did.
+Each repo below says which parts I tested, which ran live and which never did.
 
 **AI engineering**
 - **[hitl-agent](https://github.com/Zacharon/hitl-agent)**: an agent whose side effects wait for a person's approval, enforced in the dispatch code rather than the prompt. [Demo page](https://zacharon.github.io/hitl-agent/).
@@ -30,6 +33,9 @@ Every repo below says which parts were tested, which ran live and which never di
 - **[Finish Line](https://github.com/Zacharon/finish-line)**: where work stands across every repo under a folder (not saved, not pushed, not merged), read from git. MIT, [v1.0.0](https://github.com/Zacharon/finish-line/releases/tag/v1.0.0).
 - **[reachcheck](https://github.com/Zacharon/reach-check)**: which layer is blocking a port (listener, Docker, ufw or the Tailscale ACL), then a real connection to confirm. MIT, [binaries](https://github.com/Zacharon/reach-check/releases/tag/v1.0.0).
 - **[ListenVault](https://github.com/Zacharon/listen-vault)**: a self-hosted archive of your own Spotify listening history, with backups and checked restores.
+
+**Testing**
+- **[qa-portfolio](https://github.com/Zacharon/qa-portfolio)**: test plans, cases and bug reports for my own public repos, with the gaps stated up front.
 
 **Data and maps**
 - **[Live Map](https://github.com/Zacharon/live-map)**: earthquakes, hazards and weather alerts from USGS, NASA EONET, NOAA and GDACS on one map, each linked to its source. Live at [liveworldmap.netlify.app](https://liveworldmap.netlify.app/).
