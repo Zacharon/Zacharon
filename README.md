@@ -2,7 +2,7 @@
 
 I build agent workflows and data tools in Python and TypeScript. I write most of my code by directing coding agents (Claude Code, Codex and Grok) from one interface, [T3 Code](https://github.com/pingdotgg/t3code). I run them across providers so one model checks another: GPT reviews Claude's changes and Claude reviews GPT's. Tests, CI and my own review come after that. My projects cover source citations, approval before a write, and recovery after a restart.
 
-Open to remote junior AI engineer roles, AI agency work and freelance projects: [LinkedIn](https://www.linkedin.com/in/zachary-hatch-b742751aa/)
+Open to remote junior AI engineer roles, AI agency work and freelance projects: [LinkedIn](https://www.linkedin.com/in/zachhatch/)
 
 [Try Live Map](https://liveworldmap.netlify.app/) to explore natural hazards and weather alerts worldwide and trace each event to its source.
 
