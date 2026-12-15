@@ -4,14 +4,17 @@ I build agent workflows and data tools in Python and TypeScript. I write most of
 
 Open to remote junior AI engineer roles, AI agency work and freelance projects: [LinkedIn](https://www.linkedin.com/in/zachhatch/)
 
+See it all in one place on [my portfolio](https://zachary-hatch.vercel.app): skills, case studies and services.
+
 [Try Live Map](https://liveworldmap.netlify.app/) to explore natural hazards and weather alerts worldwide and trace each event to its source.
 
-## Open source (13 merged PRs in 5 projects)
+## Open source (16 merged PRs in 7 projects)
 
 - **[Scrapling](https://github.com/D4Vinci/Scrapling/pulls?q=is%3Apr+is%3Amerged+author%3AZacharon)** (1): `.parent` on text after an inline element returned the wrong element. The fix shipped in [v0.5.3](https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.3), which credits it.
 - **[T3 Code](https://github.com/pingdotgg/t3code/pulls?q=is%3Apr+is%3Amerged+author%3AZacharon)** (4): Windows fixes for link parsing, Azure clone URLs, reserved test ports and the `check:changed` script.
 - **[Open States](https://github.com/openstates/openstates-scrapers/pulls?q=is%3Apr+is%3Amerged+author%3AZacharon)** (4): an Ohio resolution that passed 95–0 was recorded as failed; also West Virginia absences and Colorado committee vote counts.
-- **[NetBox MCP Server](https://github.com/netboxlabs/netbox-mcp-server/pulls?q=is%3Apr+is%3Amerged+author%3AZacharon)** (2) and **[xerj](https://github.com/xerj-org/xerj/pulls?q=is%3Apr+is%3Amerged+author%3AZacharon)** (2, including the CLA): docs fixes and a Windows MCP field report.
+- **[NetBox MCP Server](https://github.com/netboxlabs/netbox-mcp-server/pulls?q=is%3Apr+is%3Amerged+author%3AZacharon)** (3) and **[xerj](https://github.com/xerj-org/xerj/pulls?q=is%3Apr+is%3Amerged+author%3AZacharon)** (2, including the CLA): docs fixes and a Windows MCP field report.
+- **[bat](https://github.com/sharkdp/bat/pull/4226)** (1): reads UTF-16 configuration files that start with a byte order mark. **[watchdog](https://github.com/gorakhargosh/watchdog/pull/1532)** (1): a test now accepts the extra attribute event Windows can report after a rename.
 
 In review: [Open States #6075](https://github.com/openstates/openstates-scrapers/pull/6075) (Colorado amendment votes), [Rokit #121 and #122](https://github.com/rojo-rbx/rokit/pulls?q=is%3Apr+author%3AZacharon) (system-info output and `rokit add` guidance) and [Obsidian Importer #699](https://github.com/obsidianmd/obsidian-importer/pull/699) (Logseq imports).
 
