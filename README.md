@@ -4,8 +4,6 @@ I build agent workflows and data tools in Python and TypeScript. I write most of
 
 Open to remote junior AI engineer roles, AI agency work and freelance projects: [LinkedIn](https://www.linkedin.com/in/zachhatch/)
 
-See it all in one place on [my portfolio](https://zachary-hatch.vercel.app): skills, case studies and services.
-
 [Try Live Map](https://liveworldmap.netlify.app/) to explore natural hazards and weather alerts worldwide and trace each event to its source.
 
 ## Open source (16 merged PRs in 7 projects)
