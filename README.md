@@ -1,8 +1,10 @@
-# Zach
+# Zachary Hatch
 
-I build agent workflows and data tools in Python and TypeScript. I write most of my code by directing coding agents (Claude Code and Codex) from one interface, [T3 Code](https://github.com/pingdotgg/t3code). I run them across providers so one model checks another: GPT reviews Claude's changes and Claude reviews GPT's. Tests, CI and my own review come after that. My projects cover source citations, approval before a write, and recovery after a restart.
+I build AI agents and data tools in Python and TypeScript. In [this demo](https://zachary-hatch.netlify.app/), you can approve or reject a simulated renewal email and see what the agent does next.
 
-Open to remote junior AI engineer roles, AI agency work and freelance projects: [portfolio](https://zachary-hatch.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/zachhatch/)
+**Open to remote AI engineering roles, agency work and freelance projects.** [Portfolio](https://zachary-hatch.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/zachhatch/)
+
+I direct Claude Code and Codex through [T3 Code](https://github.com/pingdotgg/t3code). They write most of the code. I set the requirements, have one model review the other's changes, then run tests and review the results myself.
 
 ## Best work
 
@@ -24,14 +26,14 @@ Each repo says what was tested, what ran live and what never did.
 
 ## Open source
 
-30 fixes merged into 13 projects by December 27, 2026. The ones I'd show first:
+[38 pull requests merged across 15 open-source projects](https://github.com/search?q=is%3Apr+author%3AZacharon+is%3Amerged+is%3Apublic+-user%3AZacharon&type=pullrequests) as of December 27, 2026. That includes a [contributor agreement](https://github.com/xerj-org/xerj/pull/1942) and a [field report](https://github.com/xerj-org/xerj/pull/1943).
 
 - **[T3 Code](https://github.com/pingdotgg/t3code/pulls?q=is%3Apr+is%3Amerged+author%3AZacharon)** (4): Windows fixes in the app I run my coding agents from, covering link parsing, Azure clone URLs, reserved test ports and the `check:changed` script.
 - **[Open States](https://github.com/openstates/openstates-scrapers/pulls?q=is%3Apr+is%3Amerged+author%3AZacharon)** (7): an Ohio resolution that passed 95–0 was recorded as failed, and Colorado votes on amendments were recorded as votes to pass the bill; also fixes for West Virginia, North Carolina and South Dakota.
 - **[Scrapling](https://github.com/D4Vinci/Scrapling/pulls?q=is%3Apr+is%3Amerged+author%3AZacharon)** (1): `.parent` on text after an inline element returned the wrong element. The fix shipped in [v0.5.3](https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.3), which credits it.
-- **[unbound-docker](https://github.com/klutchell/unbound-docker/pull/971)** (1): the health check passed while every DNS lookup was failing.
+- **[unbound-docker](https://github.com/klutchell/unbound-docker/pulls?q=is%3Apr+is%3Amerged+author%3AZacharon)** (3) including a [health check fix](https://github.com/klutchell/unbound-docker/pull/971) for a server that appeared healthy while DNS lookups failed.
 - **[NetBox MCP Server](https://github.com/netboxlabs/netbox-mcp-server/pulls?q=is%3Apr+is%3Amerged+author%3AZacharon)** (3): tool descriptions that keep their changelog and prefix guidance, and two docs fixes.
 
-Also merged: [uosc](https://github.com/tomasklaen/uosc/pulls?q=is%3Apr+is%3Amerged+author%3AZacharon) (5), [ffmpegthumbnailer](https://github.com/dirkvdb/ffmpegthumbnailer/pulls?q=is%3Apr+is%3Amerged+author%3AZacharon) (3), [bat](https://github.com/sharkdp/bat/pull/4226), [watchdog](https://github.com/gorakhargosh/watchdog/pull/1532), [cargo-fuzz](https://github.com/rust-fuzz/cargo-fuzz/pull/458), [MATE Control Center](https://github.com/mate-desktop/mate-control-center/pull/851), [Swashbuckle](https://github.com/domaindrivendev/Swashbuckle.AspNetCore/pull/4327) and [tar1090](https://github.com/wiedehopf/tar1090/pull/494).
+Other contributions include [argcomplete](https://github.com/kislyuk/argcomplete/pull/625), [uosc](https://github.com/tomasklaen/uosc/pulls?q=is%3Apr+is%3Amerged+author%3AZacharon) (7), [ffmpegthumbnailer](https://github.com/dirkvdb/ffmpegthumbnailer/pulls?q=is%3Apr+is%3Amerged+author%3AZacharon) (3), [bat](https://github.com/sharkdp/bat/pull/4226), [watchdog](https://github.com/gorakhargosh/watchdog/pull/1532), [cargo-fuzz](https://github.com/rust-fuzz/cargo-fuzz/pull/458), [MATE Control Center](https://github.com/mate-desktop/mate-control-center/pull/851), [Swashbuckle](https://github.com/domaindrivendev/Swashbuckle.AspNetCore/pull/4327) and [tar1090](https://github.com/wiedehopf/tar1090/pulls?q=is%3Apr+is%3Amerged+author%3AZacharon) (2).
 
-In review: [T3 Code #65138](https://github.com/pingdotgg/t3code/pull/65138) (SSH clone URLs on port 443), [Rokit #121 and #122](https://github.com/rojo-rbx/rokit/pulls?q=is%3Apr+author%3AZacharon) (system-info output and `rokit add` guidance), [Obsidian Importer #699](https://github.com/obsidianmd/obsidian-importer/pull/699) (Logseq imports) and [the rest](https://github.com/search?q=is%3Apr+author%3AZacharon+is%3Aopen+-user%3AZacharon&type=pullrequests).
+[See my open pull requests](https://github.com/search?q=is%3Apr+author%3AZacharon+is%3Aopen+is%3Apublic+-user%3AZacharon&type=pullrequests)
