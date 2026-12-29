@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Check a spreadsheet column for duplicate asset IDs, lost leading zeros and stray spaces. Runs in your browser without uploading your data.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
+  <title>Asset ID checker · Onboarding Data Desk</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="check.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="none">
+        <rect width="32" height="32" rx="8" fill="#086777"/>
+        <path d="M8 10h16M8 16h7m-7 6h5" stroke="white" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="m18 20 2.5 2.5L26 16" stroke="#9df1d1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      Onboarding Data Desk
+    </div>
+    <span class="private">
+      <svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7">
+        <rect x="3.5" y="8" width="13" height="10" rx="2"/>
+        <path d="M6 8V6a4 4 0 0 1 8 0v2M10 12v2"/>
+      </svg>
+      Runs locally
+    </span>
+  </header>
+  <main>
+    <h1>Asset ID checker</h1>
+    <p class="intro">Check for duplicate tags, leading-zero differences and stray spaces before you import.</p>
+    <noscript>Enable JavaScript to check IDs in this browser.</noscript>
+    <div class="workspace">
+      <section class="input" aria-labelledby="input-title">
+        <div class="row">
+          <h2 id="input-title"><label for="ids">Your asset IDs</label></h2>
+          <button type="button" class="link" id="example">Try example</button>
+          <button type="button" class="link" id="clear" hidden>Clear list</button>
+        </div>
+        <p id="hint">Paste one spreadsheet column, one ID per line.</p>
+        <div class="editor">
+          <div id="lines" aria-hidden="true"></div>
+          <textarea id="ids" rows="8" wrap="off" aria-describedby="hint error" spellcheck="false" autocomplete="off" autocapitalize="none" autocorrect="off" placeholder="Paste IDs here"></textarea>
+        </div>
+        <div class="row options">
+          <label><input type="checkbox" id="header"> First row is a header</label>
+          <span id="count">0 rows</span>
+        </div>
+        <p role="alert" id="error" hidden></p>
+        <button type="button" id="check">Check IDs <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+        <p class="privacy">Your list stays in this tab. Nothing is uploaded or saved by this tool.</p>
+      </section>
+      <section class="report" aria-labelledby="report-title">
+        <div class="row">
+          <h2 id="report-title" tabindex="-1">Example report</h2>
+          <span id="total"></span>
+        </div>
+        <p id="summary" role="status"></p>
+        <div id="findings"></div>
+        <button type="button" class="link" id="more" hidden>Show more</button>
+      </section>
+    </div>
+    <details>
+      <summary>How are matches counted?</summary>
+      <p>Exact duplicates match character for character, including case and spaces. For possible matches, we compare a separate copy without outer whitespace or leading zeros on all-digit IDs. Internal spaces and letter case still count. Your list never changes.</p>
+      <p>A dot (·) marks each outer space or tab in the report. Blank rows and stray outer spaces need review even if there’s no match. A final line break ends the last row.</p>
+      <p>Numbers refer to lines in the pasted list, including a header if present. A row can appear in more than one finding but counts once in the total. This tool compares only the list you provide. It cannot restore missing zeros or verify who owns a tag.</p>
+    </details>
+    <aside>
+      <div>
+        <h2>Which asset gets the repair?</h2>
+        <p>A hospital bed and a fire door share tag <code>000049</code>. See how a work order gets matched to the right one.</p>
+      </div>
+      <a href="https://github.com/Zacharon/onboarding-data-desk#five-questions-from-a-sample-import" target="_blank" rel="noreferrer noopener">Explore the sample on GitHub <svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+    </aside>
+  </main>
+</body>
+</html>
