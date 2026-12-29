@@ -10,7 +10,7 @@ In the demo, approve or deny a renewal email. Then try the same request again an
 
 - **For an engineering team** · [Read a merged Open States fix](https://github.com/openstates/openstates-scrapers/pull/5891). An Ohio resolution passed 95–0 and the software recorded it as a failure. I corrected how the importer reads the action.
 - **For an onboarding team** · [Check a column of asset IDs](https://zacharon.github.io/Zacharon/import-check/). Try the sample or paste one column. The check runs in your browser and flags duplicates and possible matches like `000050` and `50`. [See how those decisions affect a work order](https://github.com/Zacharon/onboarding-data-desk#five-questions-from-a-sample-import).
-- **For anyone following Congress** · [Compare New York’s senators in Tabulist](https://tabulist-by-hatch.pages.dev/state/ny#check). Download their shared votes and follow a disagreement back to the Senate record. [Choose another state](https://tabulist-by-hatch.pages.dev/).
+- **For anyone following Congress** · [See where your senators split](https://tabulist.zantar8804.chatgpt.site/senate/#ny). New York’s pair differed on 42 of 966 shared yes-or-no votes through December 20, 2026. Choose any state, then open the Senate record for a vote. [Explore the rest of Tabulist](https://tabulist-by-hatch.pages.dev/).
 - **For Android users** · [Try a night check in MindWand](https://mindwand-test.zantar8804.chatgpt.site/#night-check). Choose **Not yet**, then **Too big**, and see what changes for tomorrow. The sample works without an invite.
 
 I’m open to remote AI engineering roles, agency work and freelance projects. [Message me on LinkedIn](https://www.linkedin.com/in/zachhatch/).
